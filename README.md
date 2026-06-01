@@ -44,7 +44,6 @@ Some features are still in progress
 - A Mobile app in the future - Working on it !
 ---
 
-####  Please do contribute 🤝 , if you're interested in this project ❤️
 #### You can contact me on Discord:
  <pre>alexcs_ye</pre>
 
