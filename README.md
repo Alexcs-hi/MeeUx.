@@ -39,9 +39,12 @@ Some features are still in progress
 
 
  
-##  Work-In-Progress Features
-- **Additional themes**   
-- A Mobile app in the future - Working on it !
+##  Work-In-Progress Features 
+- ~~**Additional themes**~~
+- Blacklist tags 
+- Create collections
+- A Mobile app in the future
+
 ---
 
 #### You can contact me on Discord:
