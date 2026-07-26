@@ -1,6 +1,6 @@
 <div align="center">
 
-#  MeeUx — Explore Rule34
+# 😼 MeeUx — Explore Rule34
 
 #### MeeUx is a *rule34 search engine , explorer and downloader* built to let you easily browse, search, and explore posts from Rule34 and other boorus with a clean, modern UI.      
 
